@@ -7,3 +7,17 @@ __pycache__/
 .pytest_cache/
 *.pyc
 *.tsbuildinfo
+
+# Environment & Secrets
+backend/.env
+*.env.local
+# Python
+backend/.venv/
+*.py[cod]
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
